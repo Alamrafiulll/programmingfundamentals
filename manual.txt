@@ -1,0 +1,95 @@
+Load : Reads the file named filename.
+Format : load filename
+
+Store : Saves the active array or vectors into a csv formatted file with the name filename.
+Format : store filename
+
+Clone : Creates a copy of file1 and name it file2.
+Format : clone file1 file2
+
+html : Generates an HTML document for the loaded data/file1(if provided) and store it in a file2.
+Format : html (file1) file2
+
+Min : Displays the minimum value of all the columns. If column name provided, only displays that column.
+Format : min (columnName)
+
+Max : Displays the maximum value of all the columns. If column name provided, only displays that column.
+Format : max (columnName)
+
+Median : Displays the medians for the number columns only. If column name provided, only displays that column.
+Format : median (columnName)
+
+Mean : Displays the means of all the columns. If column name provided, only displays that column.
+Format : mean (columnName)
+
+Variance : Displays the variance of all the columns. If column name provided, only displays that column.
+Format : variance (columnName)
+
+Standard Deviation : Displays stdv of all the columns. If column name provided, only displays that column.
+Format : stdv (columnName)
+
+Add : Displays a column resulted from adding the two columns column1 and column2.
+Format : add column1 column2
+
+Subtract : Displays a column resulted from subtracting the column1 column from the column2 column.
+Format : sub column1 column2
+
+Pearson correlation : Computes the correlation between the column1 column and the column2 column using Pearson correlation.
+Format : corr column1 column2
+
+Regression : Computes the linear regression line formula for a selected column (regression estimates the best straight line to summarize the association of data).
+Format : regression columnName
+
+Show : Displays the data from the file. If column name provided, only displays that column.
+Format : show (columnName)
+
+Titles : Displays the titles of all the columns for the file.
+Format : titles
+
+Report : Displays a report that shows all the statistics for all the columns.
+Format : report
+
+Rows : Displays the number of rows.
+Format : rows
+
+Columns : Displays the number of columns.
+Format : columns
+
+Vertical Histogram : Displays a histogram for the columnName column. Frequency of the data is the y-axis.
+Format : vhisto columnName
+
+Horizontal Histogram : Displays a histogram for the columnName column. Frequency of the data is the x-axis.
+Format : hhisto columnName
+
+Sort : Sorts the data using the columnName column value.
+Format : vhisto columnName
+
+Help : Displays the commands available and how to use them.
+Format : help
+
+Manual : Displays the command for the commandName and what it does.
+Format : man commandName
+
+Oddrows : Displays the odd rows of the data.
+Format : oddrows
+
+Evenrows : Displays the even rows of the data.
+Format : evenrows
+
+Primes : Displays the prime numbers in the columnName column.
+Format : primes columnName
+
+Delete occurrence : Deletes every row that has the columnName value = value
+Format : delete occurrence columnName value
+
+Delete row : Deletes the rowNumber th row of the loaded data. The delete command will delete all the row. It will also reduce the total number of rows by 1.
+Format : delete row rowNumber
+
+Delete column : Deletes the column columnName.
+Format : delete column columnName
+
+Insert row : Inserts the values to the data in memory. The data must have the same format and order of the columns in the loaded data in the memory. It will increase the total number of rows by 1.
+Format : delete column columnName
+
+Replace : Replaces every value1 in all columns/columnName(if provided) with value2
+Format : replace (columnName) value1 value2
